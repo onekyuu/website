@@ -1,0 +1,61 @@
+.cursor {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  color: white;
+  filter: drop-shadow(0 1px 2px #000a);
+}
+
+[data-gallery-cursor]:has(> .cursor),
+[data-gallery-cursor]:has(> .cursor) > [data-gallery-photo] {
+  cursor: none;
+}
+
+[data-gallery-cursor] > .cursor {
+  opacity: 1;
+}
+
+.cursor::after,
+.frame {
+  position: absolute;
+  left: var(--pointer-x);
+  top: var(--pointer-y);
+  translate: -50% -50%;
+}
+
+.cursor::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.frame {
+  width: 28px;
+  height: 28px;
+}
+
+[data-gallery-cursor] .frame {
+  animation: spin 2s linear infinite;
+  transition: left 180ms ease-out, top 180ms ease-out, width 220ms ease-out, height 220ms ease-out;
+}
+
+[data-gallery-cursor] > [data-gallery-photo]:hover ~ .cursor .frame {
+  animation: none;
+  left: var(--frame-x);
+  top: var(--frame-y);
+  width: var(--frame-w);
+  height: var(--frame-h);
+}
+
+.frame i {
+  position: absolute;
+  width: 11px;
+  height: 11px;
+}
+
+@keyframes spin {
+  to { rotate: 360deg; }
+}
