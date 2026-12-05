@@ -64,12 +64,12 @@ const ProjectDetailPage: FC = () => {
       <ContentContainer className="flex flex-col gap-12 pb-20 mt-4 md:mt-8 md:pb-28 lg:mt-12 lg:gap-14 lg:pb-32">
         <section className="rounded-2xl project-gradient-radial-purple py-12 px-8 lg:p-10 flex flex-col gap-8 lg:gap-14">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div className="flex gap-8 justify-center md:justify-self-end items-center md:order-2">
+            <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-base md:order-2 md:justify-self-end md:text-lg">
               {formatProjectData.github_url && (
                 <Link
                   href={formatProjectData.github_url}
                   target="_blank"
-                  className="flex gap-2 text-base md:text-lg"
+                  className="flex items-center gap-2"
                 >
                   <Github className="w-5 h-5 md:w-6 md:h-6" />
                   {t("github")}
@@ -80,7 +80,7 @@ const ProjectDetailPage: FC = () => {
                 <Link
                   href={formatProjectData.live_demo_url}
                   target="_blank"
-                  className="flex gap-2"
+                  className="flex items-center gap-2"
                 >
                   <TvMinimalPlay className="w-5 h-5 md:w-6 md:h-6" />
                   {t("liveDemo")}
