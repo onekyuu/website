@@ -1,9 +1,8 @@
 const Gallery = {
   title: "Gallery.",
-  subtitleStart: "Discover the World of ",
-  subtitleEnd: "Photography Art",
-  description:
-    "A Collection of My Photographic Works, Capturing Moments, Showcasing Beauty, and Telling Stories.",
+  subtitleStart: "Capturing",
+  subtitleEnd: "moments in time",
+  description: "A personal photo collection, organized by year",
   latestPhoto: "Latest Photo",
   totalPhotos: "Total Photos",
   yearsOfPhotography: "Years of Photography",

@@ -1,13 +1,12 @@
 const Blog = {
   title: "Blog.",
-  subtitleStart: "Discover the Art of",
-  subtitleEnd: "Coding World",
+  subtitleStart: "Sharing",
+  subtitleEnd: "what I’ve learned",
+  description: "Occasional essays and notes",
   latestBlog: "Latest Post",
   allPosts: "All Posts",
-  searchPlaceholder: "Input keywords",
-  searchButton: "Search",
   readPost: "Read Post",
-  noResults: "No posts found.",
+  noPosts: "No posts yet.",
   tableOfContents: "Table of Contents",
 };
 

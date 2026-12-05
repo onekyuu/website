@@ -30,6 +30,7 @@ const PageLayout: FC<PageLayoutProps> = ({
   children,
 }) => {
   const locale = useLocale();
+  const isJapaneseHeading = isSubtitleReverse && locale === "ja";
   return (
     <div className="min-h-screen w-full">
       <div className="relative w-full min-h-[50vh] lg:min-h-[60vh]">
@@ -41,14 +42,20 @@ const PageLayout: FC<PageLayoutProps> = ({
               <h1 className="text-[var(--color-primary-900)] dark:text-[var(--color-primary-50)] text-lg md:text-xl lg:text-2xl font-bold text-center">
                 {heroContent.title}
               </h1>
-              <h2 className="text-4xl font-bold md:text-6xl md:font-medium lg:text-7xl text-center max-w-5xl">
+              <h2
+                className={cn(
+                  "text-4xl font-bold md:text-6xl md:font-medium lg:text-7xl text-center max-w-5xl",
+                  isSubtitleReverse && locale === "en" && "text-balance",
+                  isJapaneseHeading && "[&>span]:inline-block"
+                )}
+              >
                 {typeof heroContent.subtitle === "string" ? (
                   heroContent.subtitle
                 ) : (
                   <>
                     <span
                       className={cn(
-                        isSubtitleReverse && locale === "ja"
+                        isJapaneseHeading
                           ? "hero-text-gradient bg-clip-text text-transparent"
                           : "text-[var(--color-gray-900)] dark:text-[var(--color-gray-50)]"
                       )}
@@ -57,10 +64,11 @@ const PageLayout: FC<PageLayoutProps> = ({
                     </span>
                     {heroContent.subtitle.start &&
                       heroContent.subtitle.end &&
+                      !isJapaneseHeading &&
                       " "}
                     <span
                       className={cn(
-                        isSubtitleReverse && locale === "ja"
+                        isJapaneseHeading
                           ? "text-[var(--color-gray-900)] dark:text-[var(--color-gray-50)]"
                           : "hero-text-gradient bg-clip-text text-transparent"
                       )}

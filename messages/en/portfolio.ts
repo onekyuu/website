@@ -1,9 +1,8 @@
 const Portfolio = {
-  title: "Protfolio.",
-  subtitleStart: "Showcasing my ",
-  subtitleEnd: "Coding Art Masterpieces",
-  description:
-    "A Collection of My Work, Showcasing My Expertise, Skill, and Dedication to Quality.",
+  title: "Portfolio.",
+  subtitleStart: "Explore",
+  subtitleEnd: "my work",
+  description: "A selection of recent and past projects",
   latestProject: "Latest Project",
   projectSummary: "Project Summary:",
   learnMore: "Learn More",
