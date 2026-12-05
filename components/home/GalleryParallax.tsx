@@ -9,6 +9,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 import ContentContainer from "../ContentContainer";
+import GalleryTargetCursor from "./GalleryTargetCursor";
 import PhotoViewer from "../gallery/PhotoViewer";
 import { GalleryPhoto } from "@/types/gallery";
 import { cn } from "@/lib/utils";
@@ -236,6 +237,7 @@ const GalleryParallaxSection: FC<GalleryParallaxSectionProps> = ({
 
                 <button
                   type="button"
+                  data-gallery-photo
                   className="group relative min-h-[42vh] cursor-pointer overflow-hidden bg-black text-left md:min-h-full"
                   onClick={() => handlePhotoClick(photo.id)}
                   aria-label={photo.title || "Open gallery photo"}
@@ -260,6 +262,7 @@ const GalleryParallaxSection: FC<GalleryParallaxSectionProps> = ({
                     />
                   </div>
                 </button>
+                {!viewerOpen && <GalleryTargetCursor />}
               </article>
             </div>
           );
