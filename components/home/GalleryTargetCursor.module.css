@@ -43,6 +43,7 @@
 }
 
 [data-gallery-cursor] > [data-gallery-photo]:hover ~ .cursor .frame {
+  --corner-size: 22px;
   animation: none;
   left: var(--frame-x);
   top: var(--frame-y);
@@ -52,8 +53,10 @@
 
 .frame i {
   position: absolute;
-  width: 11px;
-  height: 11px;
+  width: var(--corner-size, 11px);
+  height: var(--corner-size, 11px);
+  border-color: currentColor;
+  filter: drop-shadow(1px 1px 0 #181818) drop-shadow(-1px -1px 0 #181818);
 }
 
 @keyframes spin {
