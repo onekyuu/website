@@ -1,13 +1,12 @@
 const Blog = {
   title: "ブログ。",
-  subtitleStart: "コーディングの世界",
-  subtitleEnd: "を発見する",
+  subtitleStart: "経験や気づき",
+  subtitleEnd: "を綴る",
+  description: "記事やメモを不定期に更新",
   latestBlog: "最新記事",
   allPosts: "すべての記事",
-  searchPlaceholder: "キーワードを入力してください",
-  searchButton: "検索する",
   readPost: "記事を読む",
-  noResults: "記事が見つかりません。",
+  noPosts: "まだ記事はありません。",
   tableOfContents: "目次",
 };
 

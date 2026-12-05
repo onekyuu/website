@@ -1,9 +1,8 @@
 const Gallery = {
   title: "ギャラリー。",
-  subtitleStart: "映像芸術の世界",
-  subtitleEnd: "を探求する",
-  description:
-    "私の写真作品のコレクションで、瞬間を捉え、美しさを表現し、物語を伝えます。",
+  subtitleStart: "目に留まった瞬間",
+  subtitleEnd: "を残す",
+  description: "撮影年ごとにまとめた写真集",
   latestPhoto: "最新の写真",
   totalPhotos: "写真の合計",
   yearsOfPhotography: "写真歴",

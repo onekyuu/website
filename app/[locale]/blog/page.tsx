@@ -2,8 +2,6 @@
 
 import ContentContainer from "@/components/ContentContainer";
 import PageLayout from "@/components/PageLayout";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
 import { useTranslations } from "next-intl";
 import React, { FC, useState } from "react";
 import BlogCard from "@/components/blog/BlogCard";
@@ -27,8 +25,6 @@ const BlogPage: FC = () => {
   const t = useTranslations("Blog");
   const locale = useLocale();
   const [currentPage, setCurrentPage] = useState(1);
-  const [searchQuery, setSearchQuery] = useState("");
-  const [searchInput, setSearchInput] = useState("");
   const { scrollToElement } = useScrollTo();
 
   const pageSize = 8;
@@ -41,16 +37,9 @@ const BlogPage: FC = () => {
   } = usePosts({
     page: currentPage,
     pageSize,
-    search: searchQuery,
   });
 
   const prefetchPosts = usePrefetchPosts();
-
-  const handleSearch = (e: React.FormEvent) => {
-    e.preventDefault();
-    setSearchQuery(searchInput);
-    setCurrentPage(1);
-  };
 
   const handlePageChange = (page: number) => {
     setCurrentPage(page);
@@ -62,7 +51,6 @@ const BlogPage: FC = () => {
       prefetchPosts({
         page: currentPage + 1,
         pageSize,
-        search: searchQuery,
       });
     }
   };
@@ -88,27 +76,9 @@ const BlogPage: FC = () => {
         title: t("title"),
         subtitle: { start: t("subtitleStart"), end: t("subtitleEnd") },
         extraContent: (
-          <ContentContainer className="flex items-center justify-center mt-4 md:mt-8">
-            <form
-              onSubmit={handleSearch}
-              className="flex flex-col md:flex-row w-full max-w-4xl items-center gap-2 p-4 bg-(--color-secondary-300) rounded-xl"
-            >
-              <Input
-                type="text"
-                placeholder={t("searchPlaceholder")}
-                value={searchInput}
-                onChange={(e) => setSearchInput(e.target.value)}
-              />
-              <Button
-                type="submit"
-                variant="outline"
-                className="rounded-xl cursor-pointer w-full md:w-auto"
-                size="lg"
-              >
-                {t("searchButton")}
-              </Button>
-            </form>
-          </ContentContainer>
+          <p className="text-(--color-gray-700) dark:text-(--color-gray-300) text-base md:text-lg lg:text-xl text-center mt-4">
+            {t("description")}
+          </p>
         ),
       }}
       latestContent={{
@@ -155,7 +125,7 @@ const BlogPage: FC = () => {
 
         {!isLoading && !isError && blogList.length === 0 && (
           <div className="mt-12 p-6 text-center text-gray-500 dark:text-gray-400 md:mt-14">
-            {t("noResults")}
+            {t("noPosts")}
           </div>
         )}
 

@@ -110,6 +110,7 @@ const PortfolioSection: FC<PortfolioSectionProps> = ({
                           src={project.images[0] || "/project-cover.jpeg"}
                           alt={`Project Image for ${project.slug}`}
                           className="bg-white object-contain"
+                          loading="eager"
                           sizes="(max-width: 768px) 82vw, (max-width: 1280px) 54vw, 720px"
                         />
                       </AspectRatio>

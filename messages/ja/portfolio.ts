@@ -1,9 +1,8 @@
 const Portfolio = {
   title: "ポートフォリオ。",
-  subtitleStart: "コーディングの作品",
-  subtitleEnd: "を紹介する",
-  description:
-    "私の作品をまとめたもので、専門性・スキル・品質へのこだわりを示しています。",
+  subtitleStart: "これまでの作品",
+  subtitleEnd: "を紹介",
+  description: "最近のプロジェクトから過去の制作物まで",
   latestProject: "最新のプロジェクト",
   projectSummary: "プロジェクトの概要:",
   learnMore: "詳細を見る",

@@ -1,8 +1,7 @@
 const Home = {
-  greetingLineOne: "Greetings, I'm a",
-  greetingLineTwo: "Full-Stack Developer",
-  introduce:
-    "Building robust and scalable full-stack applications to solve complex problems and deliver impactful user experiences.",
+  greetingLineOne: "LOGIC",
+  greetingLineTwo: "AND LIGHT",
+  introduce: "Full-stack developer, from interfaces to APIs",
   workWithMe: "Work with me",
   myWork: "My Work",
   skills: "Skills",

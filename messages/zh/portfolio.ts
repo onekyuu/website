@@ -1,8 +1,8 @@
 const Portfolio = {
   title: "作品集。",
-  subtitleStart: "展示我的",
-  subtitleEnd: "编程领域作品。",
-  description: "我的作品的集合，展示我的专业知识、技能和对质量的把控。",
+  subtitleStart: "展示",
+  subtitleEnd: "个人项目与作品",
+  description: "从近期项目到过往作品",
   latestProject: "最新项目",
   projectSummary: "项目简介：",
   learnMore: "了解更多",

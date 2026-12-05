@@ -1,8 +1,7 @@
 const Home = {
-  greetingLineOne: "ようこそ、私は",
-  greetingLineTwo: "フルスタック開発者です",
-  introduce:
-    "複雑な問題を解決し、影響力のあるユーザー体験を提供するために、堅牢でスケーラブルなフルスタックアプリケーションを構築しています。",
+  greetingLineOne: "LOGIC",
+  greetingLineTwo: "AND LIGHT",
+  introduce: "フルスタック開発者。UIからバックエンドまで",
   workWithMe: "一緒に働きましょう",
   myWork: "私の作品",
   skills: "スキル",
