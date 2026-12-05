@@ -236,7 +236,7 @@ const GalleryParallaxSection: FC<GalleryParallaxSectionProps> = ({
 
                 <button
                   type="button"
-                  className="group relative min-h-[42vh] overflow-hidden bg-black text-left md:min-h-full"
+                  className="group relative min-h-[42vh] cursor-pointer overflow-hidden bg-black text-left md:min-h-full"
                   onClick={() => handlePhotoClick(photo.id)}
                   aria-label={photo.title || "Open gallery photo"}
                 >
